@@ -1,0 +1,15 @@
+{
+  "$safeItemNameSingular$": "",
+  "$safeItemNamePlural$": "",
+  "$parameterSafeItemNamePluralLower$": "",
+  "$projectFolder$": "",
+  "$unitTestProjectFolder$": "",
+  "$unitTestProjectFile$": "",
+  "$services$": "",
+  "$foundations$": "",
+  "$models$": "",
+  "$previousBranch$": "",
+  "$currentBranch$": "",
+  "$username$": "",
+  "$draftPullRequest$": ""
+}
